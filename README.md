@@ -31,7 +31,7 @@ git clone https://github.com/MANISH00-CODE/Html_resume.git
 ```
 2. Open the project folder:
 ```bash
-cd resume
+cd Html_resume
 ```
 3. Open `index.html` in any web browser.
 
